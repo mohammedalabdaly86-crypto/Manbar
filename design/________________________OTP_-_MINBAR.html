@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مِنبر | MINBAR — التسجيل والدخول</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#bfc6de",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-tertiary-container": "#254188",
+            "surface-container-highest": "#33353c",
+            "surface-dim": "#11131a",
+            "surface-container-lowest": "#0c0e14",
+            "on-tertiary-fixed-variant": "#27438a",
+            "on-primary": "#3c2f00",
+            "inverse-surface": "#e1e2eb",
+            "outline": "#99907c",
+            "secondary-fixed-dim": "#bfc6de",
+            "outline-variant": "#4d4635",
+            "on-primary-container": "#554300",
+            "surface-container-high": "#282a31",
+            "on-background": "#e1e2eb",
+            "secondary-container": "#41495c",
+            "on-secondary-fixed": "#131b2d",
+            "surface-container-low": "#191b22",
+            "on-tertiary": "#082b72",
+            "primary-fixed": "#ffe088",
+            "secondary-fixed": "#dbe2fa",
+            "surface-container": "#1d1f26",
+            "inverse-on-surface": "#2e3037",
+            "primary": "#f2ca50",
+            "on-secondary-container": "#b0b8cf",
+            "on-secondary": "#283042",
+            "on-primary-fixed": "#241a00",
+            "error": "#ffb4ab",
+            "surface-variant": "#33353c",
+            "surface-tint": "#e9c349",
+            "tertiary": "#bfcdff",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#574500",
+            "surface-bright": "#373940",
+            "primary-container": "#d4af37",
+            "primary-fixed-dim": "#e9c349",
+            "tertiary-fixed": "#dbe1ff",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#00174b",
+            "background": "#11131a",
+            "surface": "#11131a",
+            "tertiary-container": "#97b0ff",
+            "inverse-primary": "#735c00",
+            "on-secondary-fixed-variant": "#3f475a",
+            "on-surface": "#e1e2eb",
+            "on-error": "#690005",
+            "on-surface-variant": "#d0c5af"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Noto Serif"],
+            "display-lg-mobile": ["Noto Serif"],
+            "body-md": ["Inter"],
+            "display-lg": ["Noto Serif"],
+            "label-md": ["IBM Plex Sans"],
+            "headline-lg": ["Noto Serif"],
+            "headline-sm": ["Noto Serif"],
+            "label-lg": ["IBM Plex Sans"],
+            "label-sm": ["IBM Plex Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Noto Serif"],
+            "title-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary">
+<!-- Ambient Luxury Background Glow -->
+<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+<div class="absolute -top-40 right-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-1/4 w-96 h-96 bg-tertiary-container/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Top Transactional Header -->
+<header class="relative z-10 w-full max-w-6xl mx-auto px-margin py-space-lg flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-low border border-primary/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">campaign</span>
+</div>
+<div>
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">مِنبر</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim border border-primary/25 rounded-lg px-space-xs py-0.5">MINBAR</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">صوتك يستحق أن يُسمع</p>
+</div>
+</div>
+<a class="flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 px-space-sm py-space-xs rounded-lg hover:bg-surface-container-low" href="#guest">
+<span>تصفح كزائر مجاناً</span>
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</a>
+</header>
+<!-- Main Auth & Onboarding Container -->
+<main class="relative z-10 w-full max-w-2xl mx-auto px-margin py-space-md flex-1 flex flex-col justify-center">
+<div class="bg-surface-container-low/90 backdrop-blur-md border border-outline-variant/40 rounded-xl p-space-lg md:p-space-xl">
+<!-- Editorial Intro -->
+<div class="text-center mb-space-lg">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-space-xs">
+          انضم إلى نخبة الإعلاميين وصنّاع المحتوى
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          منصة النشر الحر والتحليلات المعمّقة للعالم العربي
+        </p>
+</div>
+<!-- Auth Mode Switcher -->
+<div class="grid grid-cols-2 bg-surface-container-lowest p-1 rounded-xl border border-outline-variant/30 mb-space-lg">
+<button class="py-space-sm rounded-lg font-title-md text-title-md bg-surface-container-high text-primary transition-all duration-200" id="tab-register" onclick="switchAuthTab('register')" type="button">
+          إنشاء حساب جديد
+        </button>
+<button class="py-space-sm rounded-lg font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="tab-login" onclick="switchAuthTab('login')" type="button">
+          تسجيل الدخول
+        </button>
+</div>
+<!-- REGISTER VIEW -->
+<form class="space-y-space-lg" id="register-view" onsubmit="event.preventDefault();">
+<!-- 1. Account Type Selection -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-sm">
+            اختر نوع الحساب
+          </label>
+<div class="grid grid-cols-2 gap-space-md" id="account-types">
+<!-- Card 1: مستخدم عادي -->
+<button class="account-card group relative text-right p-space-md rounded-xl border border-primary bg-surface-container-high transition-all duration-200" onclick="selectAccountType(this)" type="button">
+<div class="flex items-start justify-between mb-space-xs">
+<span class="material-symbols-outlined text-primary">person</span>
+<span class="check-badge material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="font-title-md text-title-md text-on-surface">مستخدم عادي</div>
+<div class="font-label-md text-label-md text-on-surface-variant mt-0.5">متابعة الأخبار والتفاعل</div>
+</button>
+<!-- Card 2: إعلامي أو صحفي -->
+<button class="account-card group relative text-right p-space-md rounded-xl border border-outline-variant/40 bg-surface-container hover:border-primary/40 transition-all duration-200" onclick="selectAccountType(this)" type="button">
+<div class="flex items-start justify-between mb-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">mic</span>
+<span class="check-badge hidden material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="font-title-md text-title-md text-on-surface">إعلامي أو صحفي</div>
+<div class="font-label-md text-label-md text-on-surface-variant mt-0.5">تقارير موثقة وتحليلات</div>
+</button>
+<!-- Card 3: صانع محتوى -->
+<button class="account-card group relative text-right p-space-md rounded-xl border border-outline-variant/40 bg-surface-container hover:border-primary/40 transition-all duration-200" onclick="selectAccountType(this)" type="button">
+<div class="flex items-start justify-between mb-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">videocam</span>
+<span class="check-badge hidden material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="font-title-md text-title-md text-on-surface">صانع محتوى</div>
+<div class="font-label-md text-label-md text-on-surface-variant mt-0.5">بث مرئي ومقالات رأي</div>
+</button>
+<!-- Card 4: مؤسسة إعلامية -->
+<button class="account-card group relative text-right p-space-md rounded-xl border border-outline-variant/40 bg-surface-container hover:border-primary/40 transition-all duration-200" onclick="selectAccountType(this)" type="button">
+<div class="flex items-start justify-between mb-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">apartment</span>
+<span class="check-badge hidden material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="font-title-md text-title-md text-on-surface">مؤسسة إعلامية</div>
+<div class="font-label-md text-label-md text-on-surface-variant mt-0.5">حساب رسمي للوكالات</div>
+</button>
+</div>
+</div>
+<!-- 2. Input Fields -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- الاسم الكامل (الحقيقي) -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="full-name">
+              الاسم الكامل (الحقيقي) <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-lg px-space-md py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="full-name" placeholder="مثال: علي حسين الكاظمي" type="text"/>
+</div>
+<!-- الاسم الإعلامي الظاهر للجمهور -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="media-name">
+              الاسم الإعلامي الظاهر للجمهور <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-lg px-space-md py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="media-name" placeholder="مثال: علي الكاظمي" type="text"/>
+</div>
+<!-- رقم الهاتف العراقي (+964) -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="phone-iq">
+              رقم الهاتف العراقي <span class="text-primary">*</span>
+</label>
+<div class="flex items-center bg-surface-container border border-outline-variant/50 rounded-lg focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors overflow-hidden" dir="ltr">
+<span class="px-space-sm py-2.5 bg-surface-container-high text-primary font-label-lg text-label-lg border-r border-outline-variant/40 select-none">
+                +964
+              </span>
+<input class="w-full bg-transparent border-0 px-space-sm py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-0" id="phone-iq" placeholder="770 123 4567" type="tel"/>
+</div>
+</div>
+<!-- اسم المستخدم الفريد -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="username">
+              اسم المستخدم الفريد <span class="text-primary">*</span>
+</label>
+<div class="flex items-center bg-surface-container border border-outline-variant/50 rounded-lg focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors overflow-hidden" dir="ltr">
+<span class="px-space-sm py-2.5 text-outline font-label-lg text-label-lg select-none">@</span>
+<input class="w-full bg-transparent border-0 pr-space-sm pl-0 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-0" id="username" placeholder="ali_alkadhimi" type="text"/>
+</div>
+</div>
+<!-- كلمة المرور -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="password">
+              كلمة المرور <span class="text-primary">*</span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-lg px-space-md py-2.5 pl-10 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute left-3 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" onclick="togglePassword('password', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- البريد الإلكتروني (اختياري) -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="email">
+              البريد الإلكتروني <span class="text-outline">(اختياري)</span>
+</label>
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-lg px-space-md py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline text-right focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" dir="ltr" id="email" placeholder="name@minbar.iq" type="email"/>
+</div>
+</div>
+<!-- 3. OTP Verification Section -->
+<div class="bg-surface-container border border-primary/25 rounded-xl p-space-md md:p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<h2 class="font-title-md text-title-md text-on-surface">التحقق عبر رمز OTP</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">أدخل الرمز المكون من 6 خانات المرسل لهاتفك</span>
+</div>
+<!-- 6-Digit OTP Inputs -->
+<div class="flex items-center justify-center gap-space-sm sm:gap-space-md" dir="ltr">
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-11 h-12 sm:w-12 sm:h-14 text-center bg-surface-container-low border border-outline-variant/60 rounded-lg font-headline-sm text-headline-sm text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" inputmode="numeric" maxlength="1" type="text"/>
+</div>
+<!-- Resend Timer -->
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant" id="otp-timer-text">
+              إعادة إرسال الرمز خلال <span class="text-primary font-label-lg" id="otp-countdown">00:59</span>
+</span>
+<button class="font-label-md text-label-md text-outline disabled:cursor-not-allowed enabled:text-primary enabled:hover:underline transition-colors" disabled="" id="resend-otp-btn" onclick="resetOtpTimer()" type="button">
+              إعادة إرسال الرمز
+            </button>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="w-full py-3.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-title-md text-title-md transition-all duration-200 active:scale-[0.99] flex items-center justify-center gap-space-sm" type="submit">
+<span>تأكيد وإنشاء الحساب</span>
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<!-- Forgot Password Link -->
+<div class="text-center">
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors" href="#recover">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span>نسيت كلمة المرور؟ استعادة برقم الهاتف</span>
+</a>
+</div>
+</form>
+<!-- LOGIN VIEW (Hidden by default) -->
+<form class="hidden space-y-space-lg" id="login-view" onsubmit="event.preventDefault();">
+<div class="space-y-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="login-phone">
+              رقم الهاتف العراقي (+964) أو اسم المستخدم
+            </label>
+<div class="flex items-center bg-surface-container border border-outline-variant/50 rounded-lg focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors overflow-hidden" dir="ltr">
+<span class="px-space-sm py-2.5 bg-surface-container-high text-primary font-label-lg text-label-lg border-r border-outline-variant/40 select-none">
+                +964
+              </span>
+<input class="w-full bg-transparent border-0 px-space-sm py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-0" id="login-phone" placeholder="770 123 4567" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-space-xs" for="login-password">
+              كلمة المرور
+            </label>
+<div class="relative">
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-lg px-space-md py-2.5 pl-10 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="login-password" placeholder="••••••••" type="password"/>
+<button class="absolute left-3 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" onclick="togglePassword('login-password', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<button class="w-full py-3.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-title-md text-title-md transition-all duration-200 active:scale-[0.99] flex items-center justify-center gap-space-sm" type="submit">
+<span>تسجيل الدخول</span>
+<span class="material-symbols-outlined text-[20px]">login</span>
+</button>
+<div class="text-center">
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors" href="#recover">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span>نسيت كلمة المرور؟ استعادة برقم الهاتف</span>
+</a>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative z-10 w-full max-w-6xl mx-auto px-margin py-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm text-center">
+<p class="font-label-md text-label-md text-outline">
+      © 2025 منصة مِنبر (MINBAR). جميع الحقوق محفوظة.
+    </p>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#guest">
+      تصفح كزائر مجاناً
+    </a>
+</footer>
+<script>
+    function switchAuthTab(mode) {
+      const registerView = document.getElementById('register-view');
+      const loginView = document.getElementById('login-view');
+      const tabRegister = document.getElementById('tab-register');
+      const tabLogin = document.getElementById('tab-login');
+
+      if (mode === 'register') {
+        registerView.classList.remove('hidden');
+        loginView.classList.add('hidden');
+        tabRegister.classList.add('bg-surface-container-high', 'text-primary');
+        tabRegister.classList.remove('text-on-surface-variant');
+        tabLogin.classList.remove('bg-surface-container-high', 'text-primary');
+        tabLogin.classList.add('text-on-surface-variant');
+      } else {
+        loginView.classList.remove('hidden');
+        registerView.classList.add('hidden');
+        tabLogin.classList.add('bg-surface-container-high', 'text-primary');
+        tabLogin.classList.remove('text-on-surface-variant');
+        tabRegister.classList.remove('bg-surface-container-high', 'text-primary');
+        tabRegister.classList.add('text-on-surface-variant');
+      }
+    }
+
+    function selectAccountType(selectedBtn) {
+      const cards = document.querySelectorAll('.account-card');
+      cards.forEach(card => {
+        card.classList.remove('border-primary', 'bg-surface-container-high');
+        card.classList.add('border-outline-variant/40', 'bg-surface-container');
+        const badge = card.querySelector('.check-badge');
+        if (badge) badge.classList.add('hidden');
+      });
+
+      selectedBtn.classList.remove('border-outline-variant/40', 'bg-surface-container');
+      selectedBtn.classList.add('border-primary', 'bg-surface-container-high');
+      const activeBadge = selectedBtn.querySelector('.check-badge');
+      if (activeBadge) activeBadge.classList.remove('hidden');
+    }
+
+    function togglePassword(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    // OTP Auto-advance
+    const otpInputs = document.querySelectorAll('.otp-input');
+    otpInputs.forEach((input, idx) => {
+      input.addEventListener('input', (e) => {
+        const val = e.target.value.replace(/[^0-9]/g, '');
+        e.target.value = val;
+        if (val && idx < otpInputs.length - 1) {
+          otpInputs[idx + 1].focus();
+        }
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Backspace' && !e.target.value && idx > 0) {
+          otpInputs[idx - 1].focus();
+        }
+      });
+    });
+
+    // OTP Countdown Timer
+    let timeLeft = 59;
+    let timerInterval = null;
+
+    function startOtpTimer() {
+      const countdownEl = document.getElementById('otp-countdown');
+      const resendBtn = document.getElementById('resend-otp-btn');
+      resendBtn.disabled = true;
+
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        timeLeft--;
+        const formatted = timeLeft < 10 ? `00:0${timeLeft}` : `00:${timeLeft}`;
+        countdownEl.textContent = formatted;
+        if (timeLeft <= 0) {
+          clearInterval(timerInterval);
+          resendBtn.disabled = false;
+        }
+      }, 1000);
+    }
+
+    function resetOtpTimer() {
+      timeLeft = 59;
+      document.getElementById('otp-countdown').textContent = '00:59';
+      startOtpTimer();
+    }
+
+    startOtpTimer();
+  </script>
+</body></html>

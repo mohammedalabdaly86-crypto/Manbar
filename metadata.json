@@ -1,0 +1,6 @@
+{
+  "name": "مِنبر | MINBAR",
+  "description": "منصة إعلامية رقمية عربية متكاملة لنشر الأخبار والتحليلات الموثقة، إدارة حسابات الإعلاميين، وترويج المحتوى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

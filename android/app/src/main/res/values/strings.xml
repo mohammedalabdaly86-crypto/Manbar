@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مِنبر</string>
+    <string name="title_activity_main">مِنبر</string>
+    <string name="package_name">iq.minbar.app</string>
+    <string name="custom_url_scheme">iq.minbar.app</string>
+</resources>

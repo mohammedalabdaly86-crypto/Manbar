@@ -1,0 +1,17 @@
+{
+	"appId": "iq.minbar.app",
+	"appName": "مِنبر",
+	"webDir": "dist",
+	"backgroundColor": "#11131a",
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#11131a"
+	},
+	"plugins": {
+		"StatusBar": {
+			"overlaysWebView": false,
+			"style": "DARK",
+			"backgroundColor": "#11131a"
+		}
+	}
+}

@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مِنبر MINBAR — صوتك يستحق أن يُسمع</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#bfc6de",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-tertiary-container": "#254188",
+            "surface-container-highest": "#33353c",
+            "surface-dim": "#11131a",
+            "surface-container-lowest": "#0c0e14",
+            "on-tertiary-fixed-variant": "#27438a",
+            "on-primary": "#3c2f00",
+            "inverse-surface": "#e1e2eb",
+            "outline": "#99907c",
+            "secondary-fixed-dim": "#bfc6de",
+            "outline-variant": "#4d4635",
+            "on-primary-container": "#554300",
+            "surface-container-high": "#282a31",
+            "on-background": "#e1e2eb",
+            "secondary-container": "#41495c",
+            "on-secondary-fixed": "#131b2d",
+            "surface-container-low": "#191b22",
+            "on-tertiary": "#082b72",
+            "primary-fixed": "#ffe088",
+            "secondary-fixed": "#dbe2fa",
+            "surface-container": "#1d1f26",
+            "inverse-on-surface": "#2e3037",
+            "primary": "#f2ca50",
+            "on-secondary-container": "#b0b8cf",
+            "on-secondary": "#283042",
+            "on-primary-fixed": "#241a00",
+            "error": "#ffb4ab",
+            "surface-variant": "#33353c",
+            "surface-tint": "#e9c349",
+            "tertiary": "#bfcdff",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#574500",
+            "surface-bright": "#373940",
+            "primary-container": "#d4af37",
+            "primary-fixed-dim": "#e9c349",
+            "tertiary-fixed": "#dbe1ff",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#00174b",
+            "background": "#11131a",
+            "surface": "#11131a",
+            "tertiary-container": "#97b0ff",
+            "inverse-primary": "#735c00",
+            "on-secondary-fixed-variant": "#3f475a",
+            "on-surface": "#e1e2eb",
+            "on-error": "#690005",
+            "on-surface-variant": "#d0c5af"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Noto Serif"],
+            "display-lg-mobile": ["Noto Serif"],
+            "body-md": ["Inter"],
+            "display-lg": ["Noto Serif"],
+            "label-md": ["IBM Plex Sans"],
+            "headline-lg": ["Noto Serif"],
+            "headline-sm": ["Noto Serif"],
+            "label-lg": ["IBM Plex Sans"],
+            "label-sm": ["IBM Plex Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Noto Serif"],
+            "title-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-margin py-space-sm bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<button aria-label="بحث" class="p-space-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="search" type="button">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="flex flex-col items-center">
+<div class="flex items-baseline gap-space-xs">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary font-extrabold tracking-tight">مِنبر</h1>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">MINBAR</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">صوتك يستحق أن يُسمع</span>
+</div>
+<button aria-label="الإشعارات" class="relative p-space-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="notifications" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+</header>
+<main class="max-w-3xl mx-auto">
+<!-- Categories Horizontal Scroll -->
+<section aria-label="التصنيفات" class="px-margin py-space-sm">
+<div class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-space-xs">
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold transition-all active:scale-95" type="button">الكل</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">الأخبار المحلية</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">السياسة</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">الرياضة</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">الاقتصاد</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">التكنولوجيا</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">الثقافة</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">البودكاست</button>
+<button class="category-chip shrink-0 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">التقارير</button>
+</div>
+</section>
+<!-- Most Followed Journalists -->
+<section aria-label="الإعلاميون الأكثر متابعة" class="px-margin py-space-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">الإعلاميون الأكثر متابعة</h2>
+<a class="font-label-md text-label-md text-primary hover:underline" href="#">عرض الكل</a>
+</div>
+<div class="flex items-start gap-space-md overflow-x-auto no-scrollbar py-space-xs">
+<!-- Journalist 1 -->
+<div class="flex flex-col items-center shrink-0 w-20 text-center">
+<div class="relative p-0.5 rounded-full bg-primary-container">
+<img class="w-16 h-16 rounded-full object-cover bg-surface-container" data-alt="A dignified portrait of a Middle Eastern male veteran journalist in his 40s wearing a tailored dark navy suit and subtle gold tie, studio editorial lighting against a deep obsidian background, luxury journalism aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjLhgFIRQhECKth1JTCtujgjPFpFHmcbpNLV1SCUlSKbT3OP7gtmY160OONLsDcgKnQ4ea3TOeSBGi02iT1qE6417AZV_tFsw5PZ843GfZ-m2S1Il4IahTu4dYvuP9mhibOVB4a2JrgrtCOckYOqvJRVM7cVg8JikLzC8CZY7IO0qlX7nYTYN5J7rGi-fR8rFQQi_8nfrmbXj-eH7WgA-aFdtMoQa_9Ax_5NvwkBbj"/>
+<span class="absolute -bottom-0.5 -left-0.5 bg-surface-dim rounded-full p-0.5 text-primary flex items-center justify-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<span class="mt-space-xs font-label-md text-label-md text-on-surface line-clamp-1">أحمد السامرائي</span>
+<span class="font-label-sm text-label-sm text-outline">تحليل سياسي</span>
+</div>
+<!-- Journalist 2 -->
+<div class="flex flex-col items-center shrink-0 w-20 text-center">
+<div class="relative p-0.5 rounded-full bg-primary-container">
+<img class="w-16 h-16 rounded-full object-cover bg-surface-container" data-alt="A poised portrait of an Arab female investigative journalist in her 30s wearing a crisp white blazer and dark navy scarf, warm golden key light, deep dark studio backdrop, authoritative luxury editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMoWsfNO03mjp2V8ol2xM5cj_K9gv_3eGlgzNGng9JY7lEqd-Cv4ZJcDfHqM_S5qMFYQDinvWdgSu-yFrtXP4zZOMsry7ywEdLtaBFgM7MaFuCQ1JQsZOBdwVneTrpjkxezR3f1iNY3DzSkcSrrENp9u0FuE-Vt4snQ3HkKjkMGMRtxr3P3lirNzdtFEKaUbH02LPUTQ5_CRbUaZvOF3HAUQs7Cm1C1zNdM9rLvw5T"/>
+<span class="absolute -bottom-0.5 -left-0.5 bg-surface-dim rounded-full p-0.5 text-primary flex items-center justify-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<span class="mt-space-xs font-label-md text-label-md text-on-surface line-clamp-1">زينب العبيدي</span>
+<span class="font-label-sm text-label-sm text-outline">اقتصاد</span>
+</div>
+<!-- Journalist 3 -->
+<div class="flex flex-col items-center shrink-0 w-20 text-center">
+<div class="relative p-0.5 rounded-full bg-primary-container">
+<img class="w-16 h-16 rounded-full object-cover bg-surface-container" data-alt="A sharp editorial headshot of a young Middle Eastern male tech and media correspondent with glasses, wearing a dark charcoal turtleneck, subtle gold rim lighting, obsidian background, modern prestige aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Z4iXy7amnnAsJB3t42eACFrod0ygRmI88C1cC2AOxZyW8tVTVFa0T7YQ-7SWy9VpKv3H1HKKKHiQQWWli1AP0Sl8Vmwl3cH1G3tIIiJXlh7JnvOkJ_1oACUjxn1dzrxBYkckHqFTSOIC5DREsPkcryfgteFP1dyrzBHy-646eCDE1Inb_FknHX03tWfU2lAp17qRRyYbRBE3x5w9rW9p01Qjpj2W4YRPsurxkaRE"/>
+<span class="absolute -bottom-0.5 -left-0.5 bg-surface-dim rounded-full p-0.5 text-primary flex items-center justify-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<span class="mt-space-xs font-label-md text-label-md text-on-surface line-clamp-1">كريم النعيمي</span>
+<span class="font-label-sm text-label-sm text-outline">تكنولوجيا</span>
+</div>
+<!-- Journalist 4 -->
+<div class="flex flex-col items-center shrink-0 w-20 text-center">
+<div class="relative p-0.5 rounded-full bg-primary-container">
+<img class="w-16 h-16 rounded-full object-cover bg-surface-container" data-alt="A confident portrait of an Arab female cultural and arts journalist in her late 30s, wearing a dark tailored coat, soft dramatic studio lighting with warm gold accents against a midnight navy backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIOe7VXA-Par3sEPN-BWo8o001AGbx6OytBzDCkcF_hSDCoSTAMtTkHbxfOMyihzd3U7Aq1E7Xb95soAMyABj409CTPRtJfwx2DWuQElOEwGFocRcVxeTiXubd3_oWYbhGfWOfluBCRGsp0e8HP-TkXA58Kv6fm12u98BHpT4AUdYXB32xvnYO7sE4AOgEAJhxT-ubmjf-OxAI604qZNAp3p5zLYmt6pcxL8aJItZO"/>
+<span class="absolute -bottom-0.5 -left-0.5 bg-surface-dim rounded-full p-0.5 text-primary flex items-center justify-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<span class="mt-space-xs font-label-md text-label-md text-on-surface line-clamp-1">مريم الجبوري</span>
+<span class="font-label-sm text-label-sm text-outline">ثقافة</span>
+</div>
+<!-- Journalist 5 -->
+<div class="flex flex-col items-center shrink-0 w-20 text-center">
+<div class="relative p-0.5 rounded-full bg-primary-container">
+<img class="w-16 h-16 rounded-full object-cover bg-surface-container" data-alt="A charismatic portrait of a Middle Eastern male sports broadcaster in a dark navy suit, studio lighting with subtle golden highlights, deep obsidian background, high-end media personality look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH5PYWAb9oR22SOFAJMq8S1z02yuPw2d8HxqoqMjArZaNEeEi_12uTs93FeOjZgOO-A5G42R2AB2_aL12wb1GQ8eyu2iLUpPn3UO5PBMDDqeSDzjLL9hKr0ZYcH_sMVPfwf1BBBhgZ5GobG_tGuTcES4jBSLj0IHICILipJxE2pHUaSCTsQ5w8NagyfFa4cf5vGmct9_3caZCb1-kUqTSjtmZLwjD7z7s0n2VXLhGq"/>
+<span class="absolute -bottom-0.5 -left-0.5 bg-surface-dim rounded-full p-0.5 text-primary flex items-center justify-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<span class="mt-space-xs font-label-md text-label-md text-on-surface line-clamp-1">طارق الدليمي</span>
+<span class="font-label-sm text-label-sm text-outline">رياضة</span>
+</div>
+</div>
+</section>
+<!-- Editorial Feed -->
+<section aria-label="المنشورات الإعلامية" class="px-margin py-space-sm space-y-space-md">
+<!-- Post 1: Breaking News -->
+<article class="bg-surface-container rounded-xl p-space-lg border border-primary-container/30">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover bg-surface-container-high" data-alt="Editorial avatar of an Arab male political correspondent in a dark suit, studio lighting, deep navy and gold color grading." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW1brMEUFMzY8YuD3yoKNc74K741M2rjg5t-ocFKJHPIDSbIRj-GyFOy4X9EVPagpGSj8hSzK74LW9-5CWUgsH-yyJZlSHN09vXLdqbXaqz6epggHAxgJH4YoxM8-og2HhHneIdivSGIFVMl5yxuOB6lIwvjzHS4N0Tmg90y8RXQtg3gIPOOiRAic7Rm-czcwQsU3HyOnUbmxTrlF9Mhj7-n3whJJgDBxljLqvgAag"/>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface">أحمد السامرائي</span>
+<span class="text-primary flex items-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">محلل سياسي • بغداد • منذ 12 دقيقة</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+            خبر عاجل
+          </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
+          انطلاق أعمال القمة الاقتصادية الإقليمية في بغداد بمشاركة وفود رفيعة المستوى لبحث مشاريع الربط التجاري
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          تشهد العاصمة بغداد اليوم توقيع مذكرات تفاهم استراتيجية تهدف إلى تعزيز التبادل التجاري وتطوير البنية التحتية للطاقة والنقل بين دول المنطقة.
+        </p>
+<div class="flex items-center justify-between pt-space-sm border-t border-outline-variant/30 text-on-surface-variant">
+<div class="flex items-center gap-space-md">
+<button class="like-btn flex items-center gap-1 hover:text-primary transition-colors" data-icon="favorite" type="button">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="font-label-md text-label-md">1.4 ألف</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="chat_bubble" type="button">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="font-label-md text-label-md">312</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="share" type="button">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-outline" data-icon="visibility">
+<span class="material-symbols-outlined text-base">visibility</span>
+              48.2 ألف
+            </span>
+<button class="save-btn hover:text-primary transition-colors" data-icon="bookmark" type="button">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+</button>
+</div>
+</div>
+<!-- Promote Post CTA -->
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">وسّع نطاق وصول هذا الخبر إلى جمهور أوسع</span>
+<button class="px-space-md py-space-xs rounded-lg border border-primary-container/50 text-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-95" type="button">
+            روّج منشورك
+          </button>
+</div>
+</article>
+<!-- Post 2: Photojournalism Report -->
+<article class="bg-surface-container rounded-xl p-space-lg border border-outline-variant/30">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover bg-surface-container-high" data-alt="Editorial portrait of an Arab female economic journalist in a crisp blazer, studio lighting, dark navy and gold aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD046F6z2vm9xmHWPRubOPs2I36SM911CbE7aIvtWWDj5RZtJ5pqpaSUkIfbm4d5a8OsCuJ0lucMSI-wojPivVn_gae1lAuSwnP2bxLUyt1jf5WmZ09vL-dnDsMmk8NpJibbrcLvZzLFa4dYEkIRApjKupBnM_c3Yy901rQ6ohzd-cFV6fsoA2mftQ8M6vxpXIBEs_0fo74Kcu3zGhGGlnvo5s8cMxZa485VtoFAzsp"/>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface">زينب العبيدي</span>
+<span class="text-primary flex items-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">صحفية اقتصادية • البصرة • منذ ساعتين</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high text-secondary font-label-sm text-label-sm">
+            تقرير مصور
+          </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">
+          ميناء الفاو الكبير: جولة ميدانية ترصد تسارع وتيرة العمل في الأرصفة البحرية
+        </h3>
+<div class="relative rounded-xl overflow-hidden mb-space-sm">
+<img class="w-full h-56 object-cover" data-alt="A dramatic wide-angle photojournalism shot of a massive modern maritime port at twilight in Basra, towering cranes illuminated by warm golden floodlights against a deep midnight navy sky, luxury editorial documentary photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBS043XbsATAJeqVNwUun54DyeZldniSu_KQOSNZI3CJR3uBd_sdOVi-z0J1rZTFR7mxtIpml9Wfmjg0nMsncke-8EVbwPfiCFw8fkR_MJa4DaNOC5GX1Gr0tsX1c4QDK64bRZhZXbrUVZt8WZz_y6qw9tqG768v6zLo4T49khRWY9It0QsvZPlhF79GDef9VSLQP_iV8BjZYr12GIXh5TUrz2WPKukTD60dE6i_4y"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          تقرير مصور يوثق المراحل المتقدمة من إنشاء القناة الملاحية والطريق التنموي الرابط، وسط توقعات برفع الطاقة الاستيعابية للتجارة البحرية.
+        </p>
+<div class="flex items-center justify-between pt-space-sm border-t border-outline-variant/30 text-on-surface-variant">
+<div class="flex items-center gap-space-md">
+<button class="like-btn flex items-center gap-1 hover:text-primary transition-colors" data-icon="favorite" type="button">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="font-label-md text-label-md">2.8 ألف</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="chat_bubble" type="button">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="font-label-md text-label-md">490</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="share" type="button">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-outline" data-icon="visibility">
+<span class="material-symbols-outlined text-base">visibility</span>
+              91.5 ألف
+            </span>
+<button class="save-btn hover:text-primary transition-colors" data-icon="bookmark" type="button">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Post 3: Sponsored Post -->
+<article class="bg-surface-container rounded-xl p-space-lg border border-primary-container/40">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover bg-surface-container-high" data-alt="A sleek minimalist gold and dark navy emblem for an Arab technology and media summit, luxury corporate branding on obsidian background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOrJduKC98FAYVk7AdG1H7IfuEWpcqS-ImSs92dxqpBen0sKiAUfX_XwSFeQFGetFU83B_PYE3hRcz2qusxVe3RJRuaTW85QNUzcYXa4K19t-yXaXZaBLsRjvGoyD10WLeRHpTi0i1qbTxTJxISJhWfdMrEmsHPc7FCk0So-9555IyQapnGBXFK4JH4HSW-wnnAVWjN_tvfnGCtN1BnDpKscMMaXrUSwD9WM_AA10G"/>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface">مؤسسة النخبة للإعلام الرقمي</span>
+<span class="text-primary flex items-center" data-icon="verified" data-weight="fill">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">تكنولوجيا الإعلام • أربيل</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">
+            ممول
+          </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
+          ملتقى الصحافة الذكية 2025: أدوات الذكاء الاصطناعي في غرف الأخبار العربية
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          سجّل الآن لحضور الورش التدريبية المتخصصة في التحقق من المعلومات وإنتاج التقارير التفاعلية بمشاركة نخبة من خبراء الإعلام الرقمي.
+        </p>
+<div class="flex items-center justify-between pt-space-sm border-t border-outline-variant/30 text-on-surface-variant">
+<div class="flex items-center gap-space-md">
+<button class="like-btn flex items-center gap-1 hover:text-primary transition-colors" data-icon="favorite" type="button">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="font-label-md text-label-md">640</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="chat_bubble" type="button">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="font-label-md text-label-md">84</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" data-icon="share" type="button">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-outline" data-icon="visibility">
+<span class="material-symbols-outlined text-base">visibility</span>
+              32.1 ألف
+            </span>
+<button class="save-btn hover:text-primary transition-colors" data-icon="bookmark" type="button">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Local Content by Governorate -->
+<section aria-label="المحتوى المحلي حسب المحافظة" class="px-margin py-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">المحتوى المحلي حسب المحافظة</h2>
+<span class="font-label-sm text-label-sm text-primary">تغطية ميدانية</span>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<!-- Baghdad -->
+<a class="group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/30 p-space-md hover:border-primary-container/60 transition-all" href="#">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">بغداد</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="location_on">location_on</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">142 تقريراً وخبر عاجل اليوم</p>
+</a>
+<!-- Basra -->
+<a class="group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/30 p-space-md hover:border-primary-container/60 transition-all" href="#">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">البصرة</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="location_on">location_on</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">89 تقريراً اقتصادياً وميدانياً</p>
+</a>
+<!-- Erbil -->
+<a class="group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/30 p-space-md hover:border-primary-container/60 transition-all" href="#">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">أربيل</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="location_on">location_on</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">64 تغطية ثقافية وتقنية</p>
+</a>
+<!-- Mosul -->
+<a class="group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/30 p-space-md hover:border-primary-container/60 transition-all" href="#">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">الموصل</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="location_on">location_on</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">53 تقريراً حول الإعمار والتراث</p>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav aria-label="التنقل الرئيسي" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-xl px-space-sm py-space-xs active:scale-95 transition-all duration-200" data-icon="home" data-weight="fill" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" data-icon="explore" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">اكتشف</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" data-icon="add_circle" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm mt-0.5">انشر</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" data-icon="subscriptions" href="#">
+<span class="material-symbols-outlined">subscriptions</span>
+<span class="font-label-sm text-label-sm mt-0.5">متابعاتي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-xl active:scale-95 transition-all duration-200" data-icon="person" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">حسابي</span>
+</a>
+</nav>
+<script>
+    // Category chips toggle
+    document.querySelectorAll('.category-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.category-chip').forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        chip.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+      });
+    });
+
+    // Like & Save micro-interactions
+    document.querySelectorAll('.like-btn, .save-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isFilled = icon.style.fontVariationSettings.includes('1');
+        icon.style.fontVariationSettings = isFilled ? "'FILL' 0" : "'FILL' 1";
+        btn.classList.toggle('text-primary');
+      });
+    });
+  </script>
+</body></html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مِنبر | لوحة تحكم الإعلامي والاشتراكات</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#bfc6de",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-tertiary-container": "#254188",
+            "surface-container-highest": "#33353c",
+            "surface-dim": "#11131a",
+            "surface-container-lowest": "#0c0e14",
+            "on-tertiary-fixed-variant": "#27438a",
+            "on-primary": "#3c2f00",
+            "inverse-surface": "#e1e2eb",
+            "outline": "#99907c",
+            "secondary-fixed-dim": "#bfc6de",
+            "outline-variant": "#4d4635",
+            "on-primary-container": "#554300",
+            "surface-container-high": "#282a31",
+            "on-background": "#e1e2eb",
+            "secondary-container": "#41495c",
+            "on-secondary-fixed": "#131b2d",
+            "surface-container-low": "#191b22",
+            "on-tertiary": "#082b72",
+            "primary-fixed": "#ffe088",
+            "secondary-fixed": "#dbe2fa",
+            "surface-container": "#1d1f26",
+            "inverse-on-surface": "#2e3037",
+            "primary": "#f2ca50",
+            "on-secondary-container": "#b0b8cf",
+            "on-secondary": "#283042",
+            "on-primary-fixed": "#241a00",
+            "error": "#ffb4ab",
+            "surface-variant": "#33353c",
+            "surface-tint": "#e9c349",
+            "tertiary": "#bfcdff",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#574500",
+            "surface-bright": "#373940",
+            "primary-container": "#d4af37",
+            "primary-fixed-dim": "#e9c349",
+            "tertiary-fixed": "#dbe1ff",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#00174b",
+            "background": "#11131a",
+            "surface": "#11131a",
+            "tertiary-container": "#97b0ff",
+            "inverse-primary": "#735c00",
+            "on-secondary-fixed-variant": "#3f475a",
+            "on-surface": "#e1e2eb",
+            "on-error": "#690005",
+            "on-surface-variant": "#d0c5af"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Noto Serif"],
+            "display-lg-mobile": ["Noto Serif"],
+            "body-md": ["Inter"],
+            "display-lg": ["Noto Serif"],
+            "label-md": ["IBM Plex Sans"],
+            "headline-lg": ["Noto Serif"],
+            "headline-sm": ["Noto Serif"],
+            "label-lg": ["IBM Plex Sans"],
+            "label-sm": ["IBM Plex Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Noto Serif"],
+            "title-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen pb-24 md:pb-12 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-margin py-space-sm bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<div class="flex items-center gap-6">
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary font-extrabold tracking-tight" href="#">مِنبر</a>
+<nav class="hidden md:flex items-center gap-2">
+<a class="px-3 py-1.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" href="#">الرئيسية</a>
+<a class="px-3 py-1.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" href="#">اكتشف</a>
+<a class="px-3 py-1.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" href="#">انشر</a>
+<a class="px-3 py-1.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" href="#">متابعاتي</a>
+<a class="px-3 py-1.5 rounded-xl font-label-lg text-label-lg text-primary font-bold bg-surface-container-high/60 transition-all duration-200" href="#">حسابي</a>
+</nav>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="بحث" class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="search" type="button">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="الإشعارات" class="relative p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="notifications" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-margin pt-6 space-y-6">
+<!-- Creator Identity & Page Header -->
+<section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full bg-surface-container-high border border-primary-container/40 flex items-center justify-center overflow-hidden shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl">person</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h1 class="font-headline-md text-headline-md text-on-surface">لوحة تحكم الإعلامي والاشتراكات</h1>
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;" title="حساب إعلامي موثق">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">مرحباً، د. طارق العزاوي — إحصائيات الأداء، العضوية، والحملات الترويجية</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/30 font-label-md text-label-md text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+          العضوية الإعلامية الاحترافية
+        </span>
+</div>
+</section>
+<!-- 1. بطاقة حالة العضوية الإعلامية -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-low border border-primary-container/40 p-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="space-y-3 max-w-2xl">
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container/60 text-error font-label-md text-label-md border border-error/30">
+<span class="material-symbols-outlined text-sm">schedule</span>
+              مهلة 7 أيام للاشتراك
+            </span>
+<span class="font-label-md text-label-md text-primary">المتبقي: 5 أيام و 14 ساعة</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">حالة العضوية الإعلامية — تجاوزت عتبة 1,000 متابع</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            الحساب مجاني حتى <span class="text-on-surface font-semibold">999 متابعاً</span>، وعند بلوغ <span class="text-primary font-semibold">1,000 متابع</span> يصبح الاشتراك الشهري <span class="text-primary font-bold">15,000 دينار عراقي</span> للاستمرار في النشر الموثق والوصول الكامل لأدوات التحليل.
+          </p>
+<!-- Progress Indicator -->
+<div class="pt-2 space-y-2">
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-on-surface-variant">تقدم المتابعين نحو التفعيل</span>
+<span class="text-primary font-semibold">1,042 / 1,000 متابع (104%)</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full transition-all duration-500" style="width: 100%;"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end justify-center gap-3 shrink-0">
+<div class="text-right lg:text-left">
+<p class="font-label-md text-label-md text-on-surface-variant">قيمة الاشتراك الشهري</p>
+<p class="font-headline-md text-headline-md text-primary">15,000 د.ع <span class="font-label-md text-label-md text-on-surface-variant">/ شهرياً</span></p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary active:scale-95 transition-all duration-200" id="renewBtn" type="button">
+<span class="material-symbols-outlined text-xl">credit_card</span>
+            تجديد / دفع الاشتراك الآن
+          </button>
+</div>
+</div>
+</section>
+<!-- 2. بطاقات الإحصائيات السريعة -->
+<section aria-label="الإحصائيات السريعة" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter">
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-md hover:border-primary-container/40 transition-colors">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">المتابعون الحقيقيون</span>
+<span class="material-symbols-outlined text-primary text-xl">group</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface">1,042</p>
+<p class="font-label-sm text-label-sm text-primary mt-1">+12.4% هذا الشهر</p>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-md hover:border-primary-container/40 transition-colors">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">إجمالي المشاهدات</span>
+<span class="material-symbols-outlined text-primary text-xl">visibility</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface">148.5K</p>
+<p class="font-label-sm text-label-sm text-primary mt-1">+24.1% هذا الشهر</p>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-md hover:border-primary-container/40 transition-colors">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">الإعجابات</span>
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface">12,480</p>
+<p class="font-label-sm text-label-sm text-primary mt-1">+8.7% هذا الشهر</p>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-md hover:border-primary-container/40 transition-colors">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">التعليقات</span>
+<span class="material-symbols-outlined text-primary text-xl">chat_bubble</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface">1,890</p>
+<p class="font-label-sm text-label-sm text-secondary mt-1">+5.2% هذا الشهر</p>
+</div>
+<div class="col-span-2 sm:col-span-1 rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-md hover:border-primary-container/40 transition-colors">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">المشاركات</span>
+<span class="material-symbols-outlined text-primary text-xl">share</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface">3,420</p>
+<p class="font-label-sm text-label-sm text-primary mt-1">+18.9% هذا الشهر</p>
+</div>
+</section>
+<!-- Bento Grid: Chart & Promotional Campaigns -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- 3. رسم بياني لنمو المتابعين وأداء المنشورات -->
+<section class="lg:col-span-7 rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-lg flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">نمو المتابعين وأداء المنشورات</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">مقارنة تفاعل الجمهور ونمو القاعدة الجماهيرية</p>
+</div>
+<div class="inline-flex rounded-lg bg-surface-container p-1 border border-outline-variant/20 self-start">
+<button class="chart-tab px-3 py-1 rounded-md font-label-md text-label-md bg-primary-container text-on-primary-container font-semibold transition-all" data-period="7" type="button">7 أيام</button>
+<button class="chart-tab px-3 py-1 rounded-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-period="30" type="button">30 يوماً</button>
+<button class="chart-tab px-3 py-1 rounded-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-period="90" type="button">90 يوماً</button>
+</div>
+</div>
+<!-- Bar & Trend Visualization -->
+<div class="space-y-4">
+<div class="flex items-end justify-between gap-2 sm:gap-4 h-48 pt-4 border-b border-outline-variant/20" id="chartBars">
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 45%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">السبت</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 62%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الأحد</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 55%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الإثنين</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 78%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الثلاثاء</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 85%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الأربعاء</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/80 group-hover:bg-primary transition-all rounded-t-md" style="height: 70%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الخميس</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 group">
+<div class="w-full max-w-[36px] bg-surface-container-highest rounded-t-md relative overflow-hidden h-24 group-hover:bg-surface-bright transition-all">
+<div class="absolute bottom-0 inset-x-0 bg-primary rounded-t-md" style="height: 96%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">الجمعة</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-sm bg-primary"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">نمو المتابعين</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-sm bg-surface-container-highest"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">معدل الوصول</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-primary">+142 متابعاً جديداً</span>
+</div>
+</div>
+</section>
+<!-- 4. قسم «حملاتي الترويجية» -->
+<section class="lg:col-span-5 rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">حملاتي الترويجية</h2>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm border border-primary-container/30">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+              حملة نشطة
+            </span>
+</div>
+<div class="rounded-lg bg-surface-container p-space-md border border-outline-variant/20 space-y-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">ترويج مقال تحليلي</p>
+<h3 class="font-title-md text-title-md text-on-surface mt-0.5">مستقبل الاقتصاد الرقمي في العراق 2025</h3>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-2 border-t border-outline-variant/20">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">المشاهدات</p>
+<p class="font-title-md text-title-md text-on-surface">42,800</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">الوصول</p>
+<p class="font-title-md text-title-md text-on-surface">31,200</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">المبلغ المتبقي</p>
+<p class="font-title-md text-title-md text-primary">45,000 د.ع</p>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>استهلاك الميزانية</span>
+<span>55%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 55%;"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-4 w-full py-2.5 px-4 rounded-xl border border-primary-container/40 text-primary font-label-lg text-label-lg hover:bg-primary-container/10 active:scale-95 transition-all duration-200 flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-xl">campaign</span>
+          إنشاء حملة ترويجية جديدة
+        </button>
+</section>
+</div>
+<!-- 5. سجل المدفوعات والفواتير الإلكترونية وتواريخ التجديد -->
+<section class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">سجل المدفوعات والفواتير الإلكترونية</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">تواريخ التجديد، حالة الفواتير، والتحميل المباشر</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">تاريخ التجديد القادم: <strong class="text-primary">24 مايو 2025</strong></span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-right border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/20 font-label-md text-label-md text-on-surface-variant">
+<th class="py-3 px-2 font-medium">رقم الفاتورة</th>
+<th class="py-3 px-2 font-medium">التاريخ</th>
+<th class="py-3 px-2 font-medium">البيان</th>
+<th class="py-3 px-2 font-medium">المبلغ</th>
+<th class="py-3 px-2 font-medium">الحالة</th>
+<th class="py-3 px-2 font-medium text-left">الفاتورة</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20 font-body-md text-body-md">
+<tr class="hover:bg-surface-container/60 transition-colors">
+<td class="py-3.5 px-2 text-on-surface font-medium">#MNB-2025-041</td>
+<td class="py-3.5 px-2 text-on-surface-variant">17 مايو 2025</td>
+<td class="py-3.5 px-2 text-on-surface">اشتراك العضوية الإعلامية (شهري)</td>
+<td class="py-3.5 px-2 text-primary font-semibold">15,000 د.ع</td>
+<td class="py-3.5 px-2">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-error-container/50 text-error font-label-sm text-label-sm">قيد الانتظار</span>
+</td>
+<td class="py-3.5 px-2 text-left">
+<button aria-label="تحميل الفاتورة" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/60 transition-colors">
+<td class="py-3.5 px-2 text-on-surface font-medium">#MNB-2025-032</td>
+<td class="py-3.5 px-2 text-on-surface-variant">02 مايو 2025</td>
+<td class="py-3.5 px-2 text-on-surface">تمويل حملة ترويجية — الاقتصاد الرقمي</td>
+<td class="py-3.5 px-2 text-on-surface font-semibold">100,000 د.ع</td>
+<td class="py-3.5 px-2">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm">مدفوعة</span>
+</td>
+<td class="py-3.5 px-2 text-left">
+<button aria-label="تحميل الفاتورة" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="home" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="explore" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label-sm text-label-sm">اكتشف</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="add_circle" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">انشر</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-sm py-space-xs hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" data-icon="subscriptions" href="#">
+<span class="material-symbols-outlined">subscriptions</span>
+<span class="font-label-sm text-label-sm">متابعاتي</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-xl px-space-sm py-space-xs active:scale-95 transition-all duration-200" data-icon="person" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm">حسابي</span>
+</a>
+</nav>
+<script>
+    // Interactive chart period switcher
+    const tabs = document.querySelectorAll('.chart-tab');
+    const bars = document.querySelectorAll('#chartBars > div > div > div');
+    const datasets = {
+      '7': ['45%', '62%', '55%', '78%', '85%', '70%', '96%'],
+      '30': ['60%', '52%', '74%', '88%', '65%', '92%', '84%'],
+      '90': ['35%', '48%', '64%', '72%', '80%', '88%', '95%']
+    };
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+        tab.classList.remove('text-on-surface-variant');
+
+        const period = tab.getAttribute('data-period');
+        const heights = datasets[period];
+        bars.forEach((bar, idx) => {
+          if (heights[idx]) bar.style.height = heights[idx];
+        });
+      });
+    });
+
+    // Interactive subscription button feedback
+    const renewBtn = document.getElementById('renewBtn');
+    if (renewBtn) {
+      renewBtn.addEventListener('click', () => {
+        renewBtn.innerHTML = '<span class="material-symbols-outlined text-xl">check_circle</span> جاري التحويل لبوابة الدفع...';
+        setTimeout(() => {
+          renewBtn.innerHTML = '<span class="material-symbols-outlined text-xl">credit_card</span> تجديد / دفع الاشتراك الآن';
+        }, 2000);
+      });
+    }
+  </script>
+</body></html>

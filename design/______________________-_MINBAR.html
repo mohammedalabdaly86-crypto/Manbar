@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مِنبر | لوحة تحكم مالك المنصة</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#bfc6de",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-tertiary-container": "#254188",
+            "surface-container-highest": "#33353c",
+            "surface-dim": "#11131a",
+            "surface-container-lowest": "#0c0e14",
+            "on-tertiary-fixed-variant": "#27438a",
+            "on-primary": "#3c2f00",
+            "inverse-surface": "#e1e2eb",
+            "outline": "#99907c",
+            "secondary-fixed-dim": "#bfc6de",
+            "outline-variant": "#4d4635",
+            "on-primary-container": "#554300",
+            "surface-container-high": "#282a31",
+            "on-background": "#e1e2eb",
+            "secondary-container": "#41495c",
+            "on-secondary-fixed": "#131b2d",
+            "surface-container-low": "#191b22",
+            "on-tertiary": "#082b72",
+            "primary-fixed": "#ffe088",
+            "secondary-fixed": "#dbe2fa",
+            "surface-container": "#1d1f26",
+            "inverse-on-surface": "#2e3037",
+            "primary": "#f2ca50",
+            "on-secondary-container": "#b0b8cf",
+            "on-secondary": "#283042",
+            "on-primary-fixed": "#241a00",
+            "error": "#ffb4ab",
+            "surface-variant": "#33353c",
+            "surface-tint": "#e9c349",
+            "tertiary": "#bfcdff",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#574500",
+            "surface-bright": "#373940",
+            "primary-container": "#d4af37",
+            "primary-fixed-dim": "#e9c349",
+            "tertiary-fixed": "#dbe1ff",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#00174b",
+            "background": "#11131a",
+            "surface": "#11131a",
+            "tertiary-container": "#97b0ff",
+            "inverse-primary": "#735c00",
+            "on-secondary-fixed-variant": "#3f475a",
+            "on-surface": "#e1e2eb",
+            "on-error": "#690005",
+            "on-surface-variant": "#d0c5af"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Noto Serif"],
+            "display-lg-mobile": ["Noto Serif"],
+            "body-md": ["Inter"],
+            "display-lg": ["Noto Serif"],
+            "label-md": ["IBM Plex Sans"],
+            "headline-lg": ["Noto Serif"],
+            "headline-sm": ["Noto Serif"],
+            "label-lg": ["IBM Plex Sans"],
+            "label-sm": ["IBM Plex Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Noto Serif"],
+            "title-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .icon-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim text-on-surface antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (Shared Component) -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-margin py-space-sm bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<div class="flex items-center gap-space-md">
+<button aria-label="بحث" class="p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary font-extrabold tracking-tight">مِنبر</span>
+<span class="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-container/20 border border-primary/30 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] icon-filled">verified</span>
+          المالك الرئيسي
+        </span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="hidden md:flex items-center gap-space-xs px-3 py-1.5 rounded-xl bg-surface-container-low border border-outline-variant/30">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">النظام مستقر • آخر تحديث: الآن</span>
+</div>
+<button aria-label="الإشعارات" class="relative p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+<div class="flex items-center gap-space-xs pr-space-xs">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title-md text-title-md font-bold border border-primary/40">
+          م
+        </div>
+</div>
+</div>
+</header>
+<!-- Main Admin Container -->
+<main class="max-w-[1280px] mx-auto px-margin py-space-lg space-y-space-lg">
+<!-- 1. ترويسة الإدارة العليا مع شارة «المالك الرئيسي» -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-low border border-primary/25 p-space-lg">
+<div class="absolute inset-0 bg-gradient-to-l from-primary/10 via-transparent to-transparent pointer-events-none"></div>
+<div class="relative flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h1 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+              لوحة تحكم مالك المنصة
+            </h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[16px] icon-filled">workspace_premium</span>
+              المالك الرئيسي
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            المركز التنفيذي لإدارة منصة «مِنبر» الإعلامية — متابعة النمو، الإيرادات، توثيق المؤسسات، والرقابة التحريرية الفورية.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-container-high border border-outline-variant/40 text-on-surface font-label-lg text-label-lg hover:bg-surface-variant active:scale-95 transition-all" onclick="showToast('تم تحديث البيانات الإحصائية بنجاح')">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+            تحديث فوري
+          </button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary active:scale-95 transition-all" onclick="showToast('جاري تصدير التقرير التنفيذي بصيغة PDF...')">
+<span class="material-symbols-outlined text-[18px]">download</span>
+            تصدير التقرير الشامل
+          </button>
+</div>
+</div>
+</section>
+<!-- 2. إحصائيات المنصة الشاملة (Bento Grid) -->
+<section aria-labelledby="stats-heading" class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2" id="stats-heading">
+<span class="w-1.5 h-6 rounded-full bg-primary"></span>
+          إحصائيات المنصة الشاملة
+        </h2>
+<span class="font-label-md text-label-md text-on-surface-variant">بيانات حية • آخر 30 يوماً</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- إجمالي المستخدمين -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg hover:border-primary/40 transition-colors">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">group</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm">
+              +14.2%
+            </span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">إجمالي المستخدمين</p>
+<p class="font-display-lg-mobile text-display-lg-mobile text-on-surface">148,920</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-2">نشط يومياً: 42,150 مستخدم</p>
+</div>
+<!-- الحسابات الإعلامية -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg hover:border-primary/40 transition-colors">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">mic</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm">
+              +8.6%
+            </span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">الحسابات الإعلامية</p>
+<p class="font-display-lg-mobile text-display-lg-mobile text-on-surface">3,412</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-2">موثق بالشارة الذهبية: 2,180</p>
+</div>
+<!-- المؤسسات الإعلامية -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg hover:border-primary/40 transition-colors">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">apartment</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm">
+              +5.4%
+            </span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">المؤسسات الإعلامية</p>
+<p class="font-display-lg-mobile text-display-lg-mobile text-on-surface">284</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-2">وكالات أنباء وقنوات رسمية</p>
+</div>
+<!-- الإعلاميون فوق 1000 متابع -->
+<div class="rounded-xl bg-surface-container-low border border-primary/25 p-space-lg hover:border-primary/50 transition-colors">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-11 h-11 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined icon-filled">stars</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm">
+              نخبة التأثير
+            </span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">الإعلاميون فوق 1000 متابع</p>
+<p class="font-display-lg-mobile text-display-lg-mobile text-primary">1,890</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-2">يمثلون 55.4% من إجمالي الإعلاميين</p>
+</div>
+</div>
+</section>
+<!-- 3. تقارير الإيرادات المنفصلة -->
+<section aria-labelledby="revenue-heading" class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2" id="revenue-heading">
+<span class="w-1.5 h-6 rounded-full bg-primary"></span>
+          تقارير الإيرادات المنفصلة
+        </h2>
+<span class="font-label-md text-label-md text-on-surface-variant">العملة المعتمدة: الدينار العراقي (د.ع)</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<!-- إيرادات الاشتراكات الشهرية -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]">card_membership</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">إيرادات الاشتراكات الشهرية</h3>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">باقة التوثيق والمزايا الاحترافية (15,000 د.ع / شهرياً)</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary-container/20 text-primary font-label-md text-label-md font-semibold">
+              +18.4% نمو
+            </span>
+</div>
+<div class="flex items-baseline gap-2 py-space-sm border-y border-outline-variant/20">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-surface">48,600,000</span>
+<span class="font-title-md text-title-md text-primary">د.ع</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm text-center">
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">المشتركون النشطون</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">3,240</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">تجديد تلقائي</p>
+<p class="font-title-md text-title-md text-primary mt-0.5">91.5%</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">اشتراكات جديدة</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">+214</p>
+</div>
+</div>
+</div>
+<!-- إيرادات حملات الترويج -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]">campaign</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">إيرادات حملات الترويج</h3>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">ترويج الأخبار والتقارير (تبدأ من 5,000 د.ع للحملة)</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary-container/20 text-primary font-label-md text-label-md font-semibold">
+              +24.1% نمو
+            </span>
+</div>
+<div class="flex items-baseline gap-2 py-space-sm border-y border-outline-variant/20">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-surface">19,450,000</span>
+<span class="font-title-md text-title-md text-primary">د.ع</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm text-center">
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">الحملات النشطة</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">142</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">متوسط الإنفاق</p>
+<p class="font-title-md text-title-md text-primary mt-0.5">35,000 د.ع</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">قيد المراجعة</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">18</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. قوائم المراجعة السريعة + 5. أزرار إدارة سريعة -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- قوائم المراجعة السريعة (8 أعمدة على الديسكتوب) -->
+<section class="lg:col-span-8 rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm border-b border-outline-variant/20 pb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-6 rounded-full bg-primary"></span>
+            قوائم المراجعة السريعة
+          </h2>
+<!-- أزرار التبويب -->
+<div class="flex flex-wrap gap-space-xs">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold transition-all" id="tab-verification" onclick="switchTab('verification')">
+              طلبات التوثيق (4)
+            </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" id="tab-reports" onclick="switchTab('reports')">
+              المنشورات المبلغ عنها (3)
+            </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" id="tab-campaigns" onclick="switchTab('campaigns')">
+              حملات الترويج (2)
+            </button>
+</div>
+</div>
+<!-- تبويب: طلبات التوثيق الإعلامي والمؤسسات -->
+<div class="space-y-space-sm" id="panel-verification">
+<!-- طلب 1 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-start gap-space-md">
+<div class="w-11 h-11 rounded-full bg-primary-container/20 text-primary flex items-center justify-center shrink-0 font-title-md text-title-md font-bold">
+                ش
+              </div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="font-title-md text-title-md text-on-surface">شبكة الرصافة الإخبارية</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">مؤسسة إعلامية</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">وثائق التسجيل النقابي مكتملة • 42,800 متابع</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:bg-primary active:scale-95 transition-all" onclick="handleAction(this, 'تم قبول توثيق شبكة الرصافة الإخبارية')">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                قبول
+              </button>
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-surface-container-high text-error border border-error/30 font-label-md text-label-md hover:bg-error-container/30 active:scale-95 transition-all" onclick="handleAction(this, 'تم رفض طلب شبكة الرصافة الإخبارية')">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+                رفض
+              </button>
+</div>
+</div>
+<!-- طلب 2 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-start gap-space-md">
+<div class="w-11 h-11 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center shrink-0 font-title-md text-title-md font-bold">
+                ز
+              </div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="font-title-md text-title-md text-on-surface">د. زيد العبيدي</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm">إعلامي مستقل</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">هوية نقابة الصحفيين مرفقة • 18,400 متابع</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:bg-primary active:scale-95 transition-all" onclick="handleAction(this, 'تم قبول توثيق د. زيد العبيدي')">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                قبول
+              </button>
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-surface-container-high text-error border border-error/30 font-label-md text-label-md hover:bg-error-container/30 active:scale-95 transition-all" onclick="handleAction(this, 'تم رفض طلب د. زيد العبيدي')">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+                رفض
+              </button>
+</div>
+</div>
+<!-- طلب 3 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-start gap-space-md">
+<div class="w-11 h-11 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center shrink-0 font-title-md text-title-md font-bold">
+                م
+              </div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="font-title-md text-title-md text-on-surface">منصة الاقتصاد الرقمي</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">مؤسسة إعلامية</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">ترخيص هيئة الإعلام والاتصالات • 9,120 متابع</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:bg-primary active:scale-95 transition-all" onclick="handleAction(this, 'تم قبول توثيق منصة الاقتصاد الرقمي')">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                قبول
+              </button>
+<button class="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-surface-container-high text-error border border-error/30 font-label-md text-label-md hover:bg-error-container/30 active:scale-95 transition-all" onclick="handleAction(this, 'تم رفض طلب منصة الاقتصاد الرقمي')">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+                رفض
+              </button>
+</div>
+</div>
+</div>
+<!-- تبويب: المنشورات المبلغ عنها -->
+<div class="hidden space-y-space-sm" id="panel-reports">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-error/25">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[18px]">report</span>
+<h4 class="font-title-md text-title-md text-on-surface">بلاغ: نشر معلومات غير موثقة حول الموازنة</h4>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">الحساب: @news_flash_iq • عدد البلاغات: 28 بلاغاً</p>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-3.5 py-2 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md font-bold active:scale-95 transition-all" onclick="handleAction(this, 'تم حذف المنشور المخالف')">
+                حذف المنشور
+              </button>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-on-surface-variant font-label-md text-label-md active:scale-95 transition-all" onclick="handleAction(this, 'تم تجاهل البلاغ')">
+                تجاهل
+              </button>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-error/25">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[18px]">report</span>
+<h4 class="font-title-md text-title-md text-on-surface">بلاغ: انتهاك حقوق النشر لتقرير مصور</h4>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">الحساب: @media_pulse • عدد البلاغات: 12 بلاغاً</p>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-3.5 py-2 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md font-bold active:scale-95 transition-all" onclick="handleAction(this, 'تم حذف المنشور المخالف')">
+                حذف المنشور
+              </button>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-on-surface-variant font-label-md text-label-md active:scale-95 transition-all" onclick="handleAction(this, 'تم تجاهل البلاغ')">
+                تجاهل
+              </button>
+</div>
+</div>
+</div>
+<!-- تبويب: حملات الترويج قيد المراجعة -->
+<div class="hidden space-y-space-sm" id="panel-campaigns">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-primary/25">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">campaign</span>
+<h4 class="font-title-md text-title-md text-on-surface">حملة: تغطية معرض بغداد الدولي للكتاب</h4>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">الميزانية: 75,000 د.ع • المدة: 7 أيام</p>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-3.5 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold active:scale-95 transition-all" onclick="handleAction(this, 'تم اعتماد حملة الترويج')">
+                اعتماد
+              </button>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-error border border-error/30 font-label-md text-label-md active:scale-95 transition-all" onclick="handleAction(this, 'تم إيقاف الحملة')">
+                رفض
+              </button>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container border border-primary/25">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">campaign</span>
+<h4 class="font-title-md text-title-md text-on-surface">حملة: بودكاست آفاق اقتصادية - الموسم الثالث</h4>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">الميزانية: 25,000 د.ع • المدة: 3 أيام</p>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-3.5 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold active:scale-95 transition-all" onclick="handleAction(this, 'تم اعتماد حملة الترويج')">
+                اعتماد
+              </button>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-error border border-error/30 font-label-md text-label-md active:scale-95 transition-all" onclick="handleAction(this, 'تم إيقاف الحملة')">
+                رفض
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. أزرار إدارة سريعة (4 أعمدة على الديسكتوب) -->
+<aside class="lg:col-span-4 rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-lg space-y-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-6 rounded-full bg-primary"></span>
+          أدوات الإدارة السريعة
+        </h2>
+<div class="grid grid-cols-1 gap-space-sm">
+<button class="flex items-center justify-between p-space-md rounded-xl bg-surface-container border border-outline-variant/20 hover:border-primary/40 hover:bg-surface-container-high active:scale-[0.99] transition-all text-right" onclick="showToast('فتح لوحة إدارة المشرفين والصلاحيات')">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">إدارة المشرفين والصلاحيات</p>
+<p class="font-label-md text-label-md text-on-surface-variant">12 مشرفاً نشطاً حالياً</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</button>
+<button class="flex items-center justify-between p-space-md rounded-xl bg-surface-container border border-outline-variant/20 hover:border-primary/40 hover:bg-surface-container-high active:scale-[0.99] transition-all text-right" onclick="showToast('فتح إدارة التصنيفات والأقسام التحريرية')">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">category</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">التصنيفات</p>
+<p class="font-label-md text-label-md text-on-surface-variant">سياسة، اقتصاد، ثقافة، تكنولوجيا</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</button>
+<button class="flex items-center justify-between p-space-md rounded-xl bg-surface-container border border-outline-variant/20 hover:border-primary/40 hover:bg-surface-container-high active:scale-[0.99] transition-all text-right" onclick="showToast('فتح نافذة إرسال إشعارات عامة للمستخدمين')">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">إرسال إشعارات عامة</p>
+<p class="font-label-md text-label-md text-on-surface-variant">بث تنبيهات فورية لجميع المشتركين</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</button>
+<button class="flex items-center justify-between p-space-md rounded-xl bg-surface-container border border-outline-variant/20 hover:border-primary/40 hover:bg-surface-container-high active:scale-[0.99] transition-all text-right" onclick="showToast('فتح سجل الإجراءات الإدارية والرقابية')">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">history</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">سجل الإجراءات الإدارية</p>
+<p class="font-label-md text-label-md text-on-surface-variant">توثيق كامل لقرارات الإدارة</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</button>
+</div>
+</aside>
+</div>
+</main>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 left-6 z-50 hidden items-center gap-space-sm px-4 py-3 rounded-xl bg-surface-container-highest border border-primary/40 text-on-surface shadow-lg" id="toast">
+<span class="material-symbols-outlined text-primary icon-filled">check_circle</span>
+<span class="font-label-lg text-label-lg" id="toast-message"></span>
+</div>
+<script>
+    function switchTab(tabName) {
+      const tabs = ['verification', 'reports', 'campaigns'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        const panel = document.getElementById('panel-' + t);
+        if (t === tabName) {
+          btn.className = 'px-3 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold transition-all';
+          panel.classList.remove('hidden');
+        } else {
+          btn.className = 'px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all';
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    function handleAction(btn, message) {
+      const card = btn.closest('.rounded-xl');
+      card.style.opacity = '0.4';
+      card.style.pointerEvents = 'none';
+      showToast(message);
+    }
+
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-message');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+  </script>
+</body></html>
